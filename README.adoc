@@ -1,0 +1,12 @@
+= jayp
+
+The database-only "serverless" web publishing framework.
+
+Jayp leverages PostgreSQL and static site generation to provide the best of both worlds:
+
+* multiple contributors
+* data integrity
+* WYSIWYG component-based authoring
+* cheap, reliable and lightning-fast site hosting
+
+Paired with a database provider such as https://neon.com/[Neon], jayp projects run with the utmost in cost-efficiency, ease, reliability, availability and uptime.
